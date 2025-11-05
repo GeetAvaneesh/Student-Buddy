@@ -1,0 +1,10 @@
+[build]
+target = "index.html"
+
+[watch]
+ignore = ["README.md", "LICENSE"]
+
+[serve]
+port = 8080
+open = true
+
